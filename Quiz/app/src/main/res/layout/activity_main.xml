@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pergunta 1: Como você prefere agir?"
+        android:textSize="20sp" />
+
+    <RadioGroup
+        android:id="@+id/rg1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+        <RadioButton android:id="@+id/optB1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nas sombras / Estratégia"/>
+        <RadioButton android:id="@+id/optS1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Na cidade / Agilidade"/>
+        <RadioButton android:id="@+id/optC1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No fronte / Liderança"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Próxima"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>

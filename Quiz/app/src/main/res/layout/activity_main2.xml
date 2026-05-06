@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pergunta 2: Qual seu maior valor?"
+        android:textSize="20sp" />
+
+    <RadioGroup
+        android:id="@+id/rg2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+        <RadioButton android:id="@+id/optB2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Justiça a qualquer custo"/>
+        <RadioButton android:id="@+id/optS2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Responsabilidade"/>
+        <RadioButton android:id="@+id/optC2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Liberdade e Honra"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Próxima"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>
